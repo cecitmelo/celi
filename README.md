@@ -2,6 +2,8 @@
   <img src="icon-192.png" alt="Ícone do Celi" width="88" />
   <h1>celi.</h1>
   <p>um app pras minhas contas.</p>
+  <p><a href="https://cecitmelo.github.io/celi/">Abrir o Celi</a></p>
+  <p><sub>projeto pessoal · versão 1.2</sub></p>
 </div>
 
 ## Por que fiz o Celi?
@@ -13,6 +15,15 @@ O Celi nasceu como um projeto de uso exclusivamente pessoal, sem finalidade come
 Quando iniciei este projeto, ainda não tinha conhecimento prévio de desenvolvimento de aplicativos. Eu defini as funcionalidades, as regras de orçamento e a identidade que queria para o Celi, enquanto a IA me auxiliou na escrita do código e na documentação. Ainda não compreendo todo o código.
 
 Pretendo aprender programação, entender aos poucos como o aplicativo funciona, revisar o que já foi feito e, futuramente, conseguir modificá-lo e desenvolver novas funcionalidades por conta própria. Este repositório é também um registro desse processo de aprendizado.
+
+## Um pouco do aplicativo
+
+<p align="center">
+  <img src="celi-inicio.png" alt="Visão geral" width="30%" />
+  <img src="celi-registro.png" alt="Registro rápido" width="30%" />
+  <img src="celi-poupancas.png" alt="Poupanças" width="30%" />
+</p>
+<p align="center"><sub>Visão geral · Registro rápido · Poupanças — capturas com dados fictícios.</sub></p>
 
 ## O que tem no Celi
 
