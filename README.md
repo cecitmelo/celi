@@ -23,7 +23,7 @@ Pretendo aprender programação, entender aos poucos como o aplicativo funciona,
   <img src="celi-registro.png" alt="Registro rápido" width="30%" />
   <img src="celi-poupancas.png" alt="Poupanças" width="30%" />
 </p>
-<p align="center"><sub>Visão geral · Registro rápido · Poupanças — capturas com dados fictícios.</sub></p>
+<p align="center"><sub>Visão geral, Registro rápido e Poupanças (capturas com dados fictícios).</sub></p>
 
 ## O que tem no Celi
 
